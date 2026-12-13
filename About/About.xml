@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
-  <name>Dungeon Pack (Continued)</name>
+  <name>[1.6] Dungeon Pack (Continued)</name>
   <packageId>Mlie.DungeonPack</packageId>
   <author>swablu</author>
   <url>https://github.com/emipa606/DungeonPack</url>
@@ -28,10 +28,12 @@
   <description>[img]https://img.litet.net/logos/Info.png[/img]
 Update of swablus mod https://steamcommunity.com/sharedfiles/filedetails/?id=3140486097
 
-[img]https://img.litet.net/logos/Notice.png[/img]
+[b]The release of RimWorld 1.7 added a system where assets like textures and sounds can be cached to improve performance[/b].
+To avoid doubling the size of the mod, it was re-released with only this cache included, you can find the new version of this mod [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3855776557]here[/url].
+This version will not receive any further updates.
 
 [table]
-    [tr][td][url=https://discord.gg/h5TY6DA][img]https://img.litet.net/logos/Discord.png[/img][/url][/td] [td][url=https://github.com/emipa606/DungeonPack][img]https://img.litet.net/logos/Github.png[/img][/url][/td]
+    [tr][td][url=https://discord.gg/h5TY6DA][img]https://img.litet.net/logos/Discord.png[/img][/url][/td] [td][url=https://github.com/emipa606/DungeonPack/tree/assetbundles][img]https://img.litet.net/logos/Github.png[/img][/url][/td]
     [/tr]
     [tr]
         [td][img]https://img.litet.net/logos/SafeToAdd.png[/img][/td]
@@ -93,6 +95,6 @@ Compatible with CE, though the enemies/items may not be balanced.
 [*] Use [url=https://github.com/RimSort/RimSort/releases/latest]RimSort[/url] to sort your mods
 [/list] 
 
-[url=https://steamcommunity.com/sharedfiles/filedetails/changelog/3765496911][img]https://img.shields.io/github/v/release/emipa606/DungeonPack?label=latest%20version&amp;style=plastic&amp;color=9f1111&amp;labelColor=black[/img][/url] | tags: dungeon challenges, late-game content</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.6.2</modVersion>
+[url=https://steamcommunity.com/sharedfiles/filedetails/changelog/3765496911][img]https://img.shields.io/github/v/release/emipa606/DungeonPack?label=latest%20version&amp;style=plastic&amp;color=9f1111&amp;labelColor=black[/img][/url] | dungeon challenges, late-game content</description>
+  <modVersion IgnoreIfNoMatchingField="True">1.6.3</modVersion>
 </ModMetaData>

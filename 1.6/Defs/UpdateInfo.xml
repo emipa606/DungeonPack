@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<TabulaRasa.UpdateDef Abstract="true" Name="DungeonPack_UpdateInfoBase">
+		<linkUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3765496911</linkUrl>
+		<banner>UpdateInfo/DungeonPack</banner>
+	</TabulaRasa.UpdateDef>
+	<TabulaRasa.UpdateDef ParentName="DungeonPack_UpdateInfoBase" MayRequire="neronix17.toolbox">
+		<defName>DungeonPack_1_6_2</defName>
+		<date>2026/12/13</date>
+		<content>This mod has been re-released for the new version of the game. This version will remain but will not be updated further.</content>
+	</TabulaRasa.UpdateDef>
+</Defs>
+

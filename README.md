@@ -1,10 +1,12 @@
-# [Dungeon Pack (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3765496911)
+# [[1.6] Dungeon Pack (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3765496911)
 
 ![Image](https://img.litet.net/logos/Info.png)
 
 Update of swablus mod https://steamcommunity.com/sharedfiles/filedetails/?id=3140486097
 
-![Image](https://img.litet.net/logos/Notice.png)
+**The release of RimWorld 1.7 added a system where assets like textures and sounds can be cached to improve performance**.
+To avoid doubling the size of the mod, it was re-released with only this cache included, you can find the new version of this mod [here](https://steamcommunity.com/sharedfiles/filedetails/?id=3855776557).
+This version will not receive any further updates.
 	
 ![Image](https://img.litet.net/logos/OriginalDescription.png)
 
@@ -69,4 +71,4 @@ Compatible with CE, though the enemies/items may not be balanced.
 
  
 
-[![Image](https://img.shields.io/github/v/release/emipa606/DungeonPack?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/3765496911) | tags: dungeon challenges, late-game content
+[![Image](https://img.shields.io/github/v/release/emipa606/DungeonPack?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/3765496911) | dungeon challenges, late-game content

@@ -58,7 +58,4 @@
   <Folder Name="/XML/Languages/English/Keyed/">
     <File Path="../Languages/English/Keyed/Text.xml" />
   </Folder>
-  <Project Path="../../../../../../../ModPublishing/Decompiled/Assembly-CSharp.csproj">
-    <Build Project="false" />
-  </Project>
 </Solution>
