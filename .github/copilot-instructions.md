@@ -1,39 +1,86 @@
-# Copilot Instructions for RimWorld Modding Project: Dungeon Pack (Continued)
+# GitHub Copilot Instructions for Dungeon Pack (Continued)
 
 ## Mod Overview and Purpose
-The "Dungeon Pack (Continued)" mod enriches RimWorld gameplay by introducing 10 new custom quest locations that come with formidable enemies, bosses, and unique loot. Each dungeon provides a novel experience by diverging from the typical faction bases, offering unique challenges, environments, and powerful rewards. From pirate ship battles to excavating buried cities, these quests are designed for late-game challenges, pushing players to adapt and innovate.
+
+**Dungeon Pack (Continued)** is an update of the original **swablus** mod. It enhances the RimWorld game by introducing ten new custom quest locations filled with powerful enemies, bosses, and unique loot. These dungeon quests offer diverse challenges, settings, and rewards, suitable for late-game play.
 
 ## Key Features and Systems
-- **Unique Dungeons**: Each dungeon presents a specific theme and set of challenges, such as pirate ships with cannons or invisible ninja monks.
-- **New Items**: Each quest rewards players with unique relics, like an invisibility cloak or a summoning belt.
-- **Quest Acquisition**: Quests can be initiated through research and can be restarted using the quest machine.
-- **Compatibility**: The mod is compatible with Combat Extended (CE) but might require balancing when combined with other mods.
+
+### New Dungeons
+- **Pirate Ship Battle**: Engage in combat on a pirate ship with cannons.
+- **Mountain Excavation**: Dig into the mountain to uncover a lost, buried city.
+- **Invisible Ninja Monks**: Battle against ninja monks who are invisible.
+- **Maze Navigation**: Navigate a maze filled with traps and madmen.
+
+Each dungeon offers a unique challenge and a powerful custom reward.
+
+### New Items
+- **Reusable Mechanoid Ally Summoner**: Summons a mechanoid ally repeatedly.
+- **Invisibility Cloak**: Makes the wearer invisible.
+- **Phasing Belt**: Grants the wearer phasing abilities.
+- **Zeus Hammer**: Strikes a lightning bolt upon hitting.
+
+### Obtaining the Quest
+Quests can be initiated by research and restarted using a quest machine.
 
 ## Coding Patterns and Conventions
-- **C# Classes** are structured to handle different aspects of the mod, such as `DP_QuestRedoerEffect` for quest mechanics.
-- Encapsulation is used to keep code modular, with methods such as `Notify_Equipped` and `Notify_Unequipped` in classes like `HediffOnEquip`.
-- Implement standard naming conventions: `PascalCase` for public members, `camelCase` for private and local variables.
+
+### Directory Structure
+- **Source**: Contains C# source files.
+- **1.6\Defs**: Contains XML definition files.
+
+### C# Files
+- **DP_QuestRedoerEffect.cs**: Handles effects for quest redoing.
+- **LostMercyEffect.cs**: Manages effects related to lost mercy.
+- **HediffOnEquip.cs**: Manages hediffs associated with equipment.
+- **DungeonPackMod.cs**: Main mod class.
+- **HediffOnEquipComp.cs**: Component for hediffs on equipment.
+
+### XML Files
+- **Buildings.xml**: Defines building-related data.
+- **Trigger.xml**: Defines trigger-related data.
+- **Hediffs.xml**: Defines hediff-related data.
+- **Factions.xml**: Defines faction-related data.
+- **DP_MapGrandWalls.xml**: Defines custom map data.
 
 ## XML Integration
-- **XML Defs**: Use XML to define game elements like buildings, hediffs (health conditions), and factions.
-  - Example XML Def: Define a new building or trap using `<ThingDef Name="YourUniqueName">`
-- Ensure XML file paths match expected structure under `E:\SteamLibrary\steamapps\common\RimWorld\Mods\DungeonPack\1.6\Defs\`.
+
+**Dungeon Pack (Continued)** uses XML files to define various game elements such as buildings, triggers, hediffs, factions, and custom map data. XML files are located in the `1.6\Defs` directory. Each XML file defines specific game elements, ensuring mod compatibility and functionality.
 
 ## Harmony Patching
-- Utilize the Harmony library for patching core RimWorld methods to introduce new mechanics or alter existing ones.
-- Follow the pattern of creating `HarmonyPatch` classes to modify or extend game behaviors without altering original source code.
+
+Harmony patching is used to modify vanilla RimWorld behavior to integrate new features. Key Harmony patches include:
+- Modifying quest initiation and redoing mechanisms.
+- Enhancing enemy behavior and combat dynamics.
+- Implementing unique item effects and interactions.
 
 ## Suggestions for Copilot
-- **Code Completion**: Use Copilot to predict and complete repetitive code blocks, such as multiple XML entries for new items or dungeons.
-- **Error Fixing**: Automate error detection and refactoring suggestions, especially when integrating with other mods or expanding functionality.
-- **Pattern Recognition**: Leverage Copilot to recognize common coding patterns within the project, such as patterns in quest generation or item property definitions.
-- **Documentation**: Encourage Copilot to generate XML comments for C# methods and classes, enhancing maintainability.
+
+### General Guidelines
+- **Follow C# Best Practices**: Use meaningful variable names, adhere to coding standards, and maintain readability.
+- **Respect XML Structure**: Ensure XML modifications align with RimWorld's expected format and avoid breaking vanilla functionality.
+- **Test Thoroughly**: After implementing changes, thoroughly test the mod to ensure stability and compatibility.
+
+### Specific Suggestions
+- **Quest Management**: Focus on improving quest initiation, redoing, and progression.
+- **Enemy Behavior**: Enhance enemy AI to make battles more engaging.
+- **Item Effects**: Develop unique and innovative effects for new items.
+- **Harmony Patches**: Ensure patches are well-documented and maintain compatibility with other mods.
 
 ## Additional Resources
-- For troubleshooting and community support, use the dedicated Discord channel or the GitHub repository discussion features.
-- Utilize tools like RimSort for optimal mod order configuration.
 
-By adhering to this guide, you can effectively develop and expand upon the "Dungeon Pack (Continued)" mod, creating a richly immersive experience within RimWorld.
+- **Custom Quest Framework**: Used for quest management.
+- **Vanilla Expanded**: Provides additional factional content.
+- **Geological Landforms**: Enhances map generation.
+
+## Support
+
+For any issues or questions, please:
+- Use the Discord channel for error reporting.
+- Post logs using the Log Uploader.
+- Sort mods using RimSort for better compatibility.
+
+By following these guidelines, you can contribute effectively to the **Dungeon Pack (Continued)** mod and enhance the RimWorld experience for players.
 
 ## Project Solution Guidelines
 - Relevant mod XML files are included as Solution Items under the solution folder named XML, these can be read and modified from within the solution.
@@ -43,6 +90,14 @@ By adhering to this guide, you can effectively develop and expand upon the "Dung
 - In the solution is also a project called Assembly-CSharp, containing a read-only version of the decompiled game source, for reference and debugging purposes.
 - For any new documentation, update this copilot-instructions.md file rather than creating separate documentation files.
 
+
+## Temporary files
+
+- Do not create temporary files, build output, test artifacts, or Copilot session
+  folders inside the mod root.
+- Store temporary artifacts under `%USERPROFILE%\CopilotTemp\[modname]`.
+- Direct build and test output there as well, without changing project settings.
+- Clean up task-specific temporary artifacts when finished.
 
 ## Hard rules (must follow)
 - Do NOT run commands that modify the repo (no git commit, git apply, dotnet format) unless explicitly asked.
