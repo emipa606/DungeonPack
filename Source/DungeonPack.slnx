@@ -18,9 +18,6 @@
   <Folder Name="/XML/1.6/Defs/Items/">
     <File Path="../1.6/Defs/Items/Items.xml" />
   </Folder>
-  <Folder Name="/XML/" />
-  <Folder Name="/XML/1.6/" />
-  <Folder Name="/XML/1.6/Defs/" />
   <Folder Name="/XML/1.6/Defs/Buildings/">
     <File Path="../1.6/Defs/Buildings/Buildings.xml" />
     <File Path="../1.6/Defs/Buildings/Trigger.xml" />
@@ -58,9 +55,10 @@
   <Folder Name="/XML/About/">
     <File Path="../About/about.xml" />
   </Folder>
-  <Folder Name="/XML/Language/" />
-  <Folder Name="/XML/Language/English/" />
-  <Folder Name="/XML/Language/English/Keyed/">
+  <Folder Name="/XML/Languages/English/Keyed/">
     <File Path="../Languages/English/Keyed/Text.xml" />
   </Folder>
+  <Project Path="../../../../../../../ModPublishing/Decompiled/Assembly-CSharp.csproj">
+    <Build Project="false" />
+  </Project>
 </Solution>

@@ -1,75 +1,39 @@
-# GitHub Copilot Instructions for Dungeon Pack (Continued) Modding Project
+# Copilot Instructions for RimWorld Modding Project: Dungeon Pack (Continued)
 
 ## Mod Overview and Purpose
-
-**Mod Name:** Dungeon Pack (Continued)
-
-**Mod Description:**
-Dungeon Pack is an adventurous mod for RimWorld that extends gameplay by introducing 10 new custom quest locations. These locations are filled with unique challenges, powerful enemies, bosses, and distinctive loot. The mod offers a departure from traditional faction bases by providing dungeons with varied challenges such as pirate ships, buried cities, and mazes filled with traps. Designed for late-game players seeking difficult content, the mod may also release a less challenging version in the future.
+The "Dungeon Pack (Continued)" mod enriches RimWorld gameplay by introducing 10 new custom quest locations that come with formidable enemies, bosses, and unique loot. Each dungeon provides a novel experience by diverging from the typical faction bases, offering unique challenges, environments, and powerful rewards. From pirate ship battles to excavating buried cities, these quests are designed for late-game challenges, pushing players to adapt and innovate.
 
 ## Key Features and Systems
-
-1. **New Dungeons:**
-   - Innovative quest locations with unique scenarios like fighting on a pirate ship or battling invisible ninja monks.
-   - Each dungeon offers a distinct challenge and a custom reward.
-
-2. **New Items:**
-   - Special relics obtainable through quests, including a mechanoid ally summoner and a cloak for invisibility.
-   - Unique items adding new abilities such as phasing and lightning strikes.
-
-3. **Quest System:**
-   - Quests initiate through research and are restartable via a quest machine.
-   - Integration with Custom Quest Framework for quest management.
+- **Unique Dungeons**: Each dungeon presents a specific theme and set of challenges, such as pirate ships with cannons or invisible ninja monks.
+- **New Items**: Each quest rewards players with unique relics, like an invisibility cloak or a summoning belt.
+- **Quest Acquisition**: Quests can be initiated through research and can be restarted using the quest machine.
+- **Compatibility**: The mod is compatible with Combat Extended (CE) but might require balancing when combined with other mods.
 
 ## Coding Patterns and Conventions
-
-- **C# Code Structure:**
-  - Organize classes based on functionality (e.g., effects, item logic) using namespaces and partial classes when necessary.
-  - Utilize clear and consistent naming conventions for classes and method names for readability.
-  - Apply object-oriented principles to structure code, ensuring encapsulation and separation of concerns.
-
-- **XML Usage:**
-  - Keep XML files organized by content type (e.g., `Buildings.xml`, `Items.xml`).
-  - Use clear and descriptive tags for definitions for easy identification and reference.
-  - Maintain proper formatting and indentation to enhance clarity.
+- **C# Classes** are structured to handle different aspects of the mod, such as `DP_QuestRedoerEffect` for quest mechanics.
+- Encapsulation is used to keep code modular, with methods such as `Notify_Equipped` and `Notify_Unequipped` in classes like `HediffOnEquip`.
+- Implement standard naming conventions: `PascalCase` for public members, `camelCase` for private and local variables.
 
 ## XML Integration
-
-Incorporate XML definitions for game entities such as items, buildings, factions, and hediffs. Ensure each definition is unique and corresponds to the content being introduced. Use XML to configure attributes and relationships for new game features.
-
-- Use `ThingDef` for defining new items and objects in the game.
-- Employ `HediffDef` to introduce new health conditions or effects.
-- Define faction-specific entities with `FactionDef`.
+- **XML Defs**: Use XML to define game elements like buildings, hediffs (health conditions), and factions.
+  - Example XML Def: Define a new building or trap using `<ThingDef Name="YourUniqueName">`
+- Ensure XML file paths match expected structure under `E:\SteamLibrary\steamapps\common\RimWorld\Mods\DungeonPack\1.6\Defs\`.
 
 ## Harmony Patching
-
-Utilize Harmony to seamlessly integrate and modify existing game functionalities without altering the original codebase:
-
-- Create patch classes for methods you wish to alter or extend.
-- Use Harmony annotations such as `Prefix` and `Postfix` to indicate the parts of methods you are patching.
-- Ensure compatibility by isolating patches to avoid interference with other mods.
+- Utilize the Harmony library for patching core RimWorld methods to introduce new mechanics or alter existing ones.
+- Follow the pattern of creating `HarmonyPatch` classes to modify or extend game behaviors without altering original source code.
 
 ## Suggestions for Copilot
+- **Code Completion**: Use Copilot to predict and complete repetitive code blocks, such as multiple XML entries for new items or dungeons.
+- **Error Fixing**: Automate error detection and refactoring suggestions, especially when integrating with other mods or expanding functionality.
+- **Pattern Recognition**: Leverage Copilot to recognize common coding patterns within the project, such as patterns in quest generation or item property definitions.
+- **Documentation**: Encourage Copilot to generate XML comments for C# methods and classes, enhancing maintainability.
 
-1. **Focus on Data-Driven Design:**
-   - Leverage XML for ease of configuration and expansion, minimizing hardcoding in C#.
+## Additional Resources
+- For troubleshooting and community support, use the dedicated Discord channel or the GitHub repository discussion features.
+- Utilize tools like RimSort for optimal mod order configuration.
 
-2. **Collaboration and Documentation:**
-   - Encourage thorough commenting in code and XML files to aid understanding and collaboration.
-
-3. **Diagnostic Tools:**
-   - Use logging extensively to track the flow of execution and capture errors or inconsistencies.
-
-4. **Optimize with Performance in Mind:**
-   - Consider efficiency and performance, especially when handling complex dungeon scenarios and quests.
-
-5. **Test for Compatibility:**
-   - Regularly test with other popular mods to ensure compatibility, making adjustments as required.
-
-By adhering to these instructions, Copilot can assist you in maintaining clear and manageable code as well as seamlessly integrating new features into the Dungeon Pack mod.
-
-
-This `.github/copilot-instructions.md` file is designed to assist developers working on the Dungeon Pack (Continued) mod by providing comprehensive guidelines for coding and integration using best practices in both C# and XML.
+By adhering to this guide, you can effectively develop and expand upon the "Dungeon Pack (Continued)" mod, creating a richly immersive experience within RimWorld.
 
 ## Project Solution Guidelines
 - Relevant mod XML files are included as Solution Items under the solution folder named XML, these can be read and modified from within the solution.
@@ -83,4 +47,6 @@ This `.github/copilot-instructions.md` file is designed to assist developers wor
 ## Hard rules (must follow)
 - Do NOT run commands that modify the repo (no git commit, git apply, dotnet format) unless explicitly asked.
 - Prefer minimal reads: read only the smallest code region needed (around the suspicious lines).
+- When mentioning SonarQube issues, automatically use the SonarQube MCP service to fetch and address issues instead of making inferred fixes without querying SonarQube first.
+- When mentioning the rimworld log, automatically use the Rimworld MCP service to fetch the log.
 
