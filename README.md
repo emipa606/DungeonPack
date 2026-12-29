@@ -1,4 +1,4 @@
-# [Dungeon Pack (Continued)]()
+# [Dungeon Pack (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3855776557)
 
 ![Image](https://img.litet.net/logos/Info.png)
 
@@ -68,4 +68,6 @@ Compatible with CE, though the enemies/items may not be balanced.
 -  If you have the solution for a problem, please post it to the GitHub repository.
 -  Use [RimSort](https://github.com/RimSort/RimSort/releases/latest) to sort your mods
 
-  | dungeon challenges, late-game content
+  | dungeon challenges, late-game content 
+
+[![Image](https://img.shields.io/github/v/release/emipa606/DungeonPack?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/3855776557) | dungeon challenges, late-game content
